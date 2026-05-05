@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dua App</title>
+
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      margin-top: 100px;
+    }
+
+    #dua {
+      font-size: 22px;
+      margin: 20px;
+      color: #333;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🤲 Dua App</h1>
+
+  <p id="dua">Click button to see a dua</p>
+
+  <button id="btn">Next Dua</button>
+
+  <script>
+    let duas = [
+      "Allahu Akbar",
+      "Alhamdulillah",
+      "Astaghfirullah",
+      "SubhanAllah"
+    ];
+
+    let button = document.getElementById("btn");
+    let duaText = document.getElementById("dua");
+
+    button.addEventListener("click", function() {
+      let randomIndex = Math.floor(Math.random() * duas.length);
+      duaText.innerText = duas[randomIndex];
+    });
+  </script>
+
+</body>
+</html>
